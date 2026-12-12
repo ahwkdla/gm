@@ -1,0 +1,12 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Export builds
+/build/
+*.exe
+*.pck
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
