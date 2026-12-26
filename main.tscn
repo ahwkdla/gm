@@ -1,11 +1,6 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=2 format=3 uid="uid://c0seongbulmain01"]
 
 [ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
-[ext_resource type="Script" path="res://scripts/egg_view.gd" id="2_egg"]
 
-[node name="Main" type="Node2D"]
+[node name="Main" type="Node3D"]
 script = ExtResource("1_main")
-
-[node name="EggView" type="Node2D" parent="."]
-position = Vector2(640, 350)
-script = ExtResource("2_egg")
